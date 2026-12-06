@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DJ LUKAS - Official Website</title>
+    <title>LUKAS - Official Website</title>
+
     <style>
         * {
             margin: 0;
@@ -14,7 +16,7 @@
         }
 
         body {
-            background-color: #08080a;
+            background-color: #000000;
             color: #ffffff;
             line-height: 1.6;
         }
@@ -27,18 +29,25 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 20px 50px;
-            background: rgba(8, 8, 10, 0.85);
+            padding: 15px 50px;
+            background: rgba(0, 0, 0, 0.92);
             backdrop-filter: blur(10px);
             z-index: 1000;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            border-bottom: 1px solid rgba(255,255,255,0.08);
         }
 
-        .logo-text {
-            font-size: 1.5rem;
-            font-weight: 900;
-            letter-spacing: 3px;
-            text-transform: uppercase;
+        .nav-logo {
+            width: 170px;
+            height: 48px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .nav-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
         }
 
         nav ul {
@@ -64,27 +73,34 @@
         /* Hero / Startscherm */
         .hero {
             height: 100vh;
+            min-height: 600px;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-            background: radial-gradient(circle at center, #161b29 0%, #08080a 75%);
+            background: #000000;
             padding: 0 20px;
         }
 
-        .hero h1 {
-            font-size: 4.5rem;
-            font-weight: 900;
-            letter-spacing: 8px;
-            text-transform: uppercase;
-            margin-bottom: 10px;
+        .hero-logo {
+            width: min(850px, 90vw);
+            height: clamp(100px, 22vw, 220px);
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+
+        .hero-logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
         }
 
         .hero p {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             color: #a0aab8;
-            letter-spacing: 4px;
+            letter-spacing: 5px;
             text-transform: uppercase;
             margin-bottom: 30px;
         }
@@ -104,10 +120,10 @@
 
         .btn:hover {
             background-color: #ffffff;
-            color: #08080a;
+            color: #000000;
         }
 
-        /* Secties algemeen */
+        /* Algemene secties */
         section {
             padding: 100px 20px;
             max-width: 1000px;
@@ -133,8 +149,8 @@
         .about-img {
             width: 100%;
             height: 380px;
-            background-color: #16181f;
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            background-color: #111111;
+            border: 1px solid rgba(255,255,255,0.1);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -156,7 +172,7 @@
             justify-content: space-between;
             align-items: center;
             padding: 25px 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
         }
 
         .tour-date {
@@ -194,15 +210,15 @@
 
         .ticket-btn:hover {
             background: #ffffff;
-            color: #08080a;
+            color: #000000;
         }
 
         /* Music */
         .music-placeholder {
-            background: #11131a;
+            background: #111111;
             padding: 40px;
             text-align: center;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255,255,255,0.08);
             color: #888;
         }
 
@@ -215,9 +231,9 @@
         }
 
         .contact-box {
-            background: #11131a;
+            background: #111111;
             padding: 40px 20px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255,255,255,0.08);
         }
 
         .contact-box h3 {
@@ -238,7 +254,7 @@
         footer {
             text-align: center;
             padding: 40px 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            border-top: 1px solid rgba(255,255,255,0.08);
             color: #666;
             font-size: 0.85rem;
             letter-spacing: 1px;
@@ -247,18 +263,33 @@
         /* Mobiel */
         @media (max-width: 768px) {
             nav {
-                padding: 15px 20px;
+                padding: 12px 20px;
             }
+
+            .nav-logo {
+                width: 135px;
+                height: 40px;
+            }
+
             nav ul {
                 display: none;
             }
-            .hero h1 {
-                font-size: 2.8rem;
+
+            .hero-logo {
+                width: 95vw;
+                height: 25vw;
             }
+
+            .hero p {
+                font-size: 0.85rem;
+                letter-spacing: 3px;
+            }
+
             .about-grid,
             .contact-grid {
                 grid-template-columns: 1fr;
             }
+
             .tour-item {
                 flex-direction: column;
                 align-items: flex-start;
@@ -267,10 +298,15 @@
         }
     </style>
 </head>
+
 <body>
 
+    <!-- Navigatie -->
     <nav>
-        <div class="logo-text">DJ LUKAS</div>
+        <div class="nav-logo">
+            <img src="Minimalistisch wit Lukas-logo.webp" alt="LUKAS Logo">
+        </div>
+
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -280,69 +316,112 @@
         </ul>
     </nav>
 
+    <!-- Startpagina -->
     <header id="home" class="hero">
-        <h1>DJ LUKAS</h1>
+
+        <div class="hero-logo">
+            <img src="Minimalistisch wit Lukas-logo.webp" alt="LUKAS">
+        </div>
+
         <p>EDM • Belgium</p>
+
         <a href="#tour" class="btn">Upcoming Shows</a>
+
     </header>
 
+    <!-- About -->
     <section id="about">
         <h2>About</h2>
+
         <div class="about-grid">
+
             <div class="about-img">
-                <!-- Vervang dit blok door: <img src="persfoto.jpg" alt="DJ LUKAS" style="width:100%; height:100%; object-fit:cover;"> -->
                 Plaats hier je persfoto
             </div>
+
             <div class="about-text">
-                <p>Hailing from Belgium, <strong>DJ LUKAS</strong> brings high-energy EDM sets packed with euphoric melodies, heavy drops, and festival-ready energy.</p>
-                <p>With a passion for crowd control and modern electronic sounds, DJ LUKAS turns every club night and festival stage into an unforgettable experience.</p>
+                <p>
+                    Hailing from Belgium, <strong>LUKAS</strong>
+                    brings high-energy EDM sets packed with
+                    euphoric melodies, heavy drops, and
+                    festival-ready energy.
+                </p>
+
+                <p>
+                    With a passion for crowd control and
+                    modern electronic sounds, LUKAS turns
+                    every club night and festival stage into
+                    an unforgettable experience.
+                </p>
             </div>
+
         </div>
     </section>
 
+    <!-- Tour Dates -->
     <section id="tour">
         <h2>Tour Dates</h2>
+
         <div class="tour-item">
             <div class="tour-date">DEC 31 2026</div>
+
             <div class="tour-info">
                 <h3>New Year's Eve Bash</h3>
                 <span>Aalst, Belgium</span>
             </div>
+
             <a href="#contact" class="ticket-btn">Info</a>
         </div>
+
         <div class="tour-item">
             <div class="tour-date">JAN 16 2027</div>
+
             <div class="tour-info">
                 <h3>Winter EDM Night</h3>
                 <span>Ghent, Belgium</span>
             </div>
+
             <a href="#contact" class="ticket-btn">Tickets</a>
         </div>
+
     </section>
 
+    <!-- Music -->
     <section id="music">
         <h2>Music</h2>
+
         <div class="music-placeholder">
-            Plak hier later de embed-code van je Spotify-profiel, SoundCloud-mix of YouTube-set.
+            Plak hier later de embed-code van je Spotify-profiel,
+            SoundCloud-mix of YouTube-set.
         </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact">
         <h2>Contact</h2>
+
         <div class="contact-grid">
+
             <div class="contact-box">
                 <h3>Bookings</h3>
-                <a href="mailto:bookings.lukas@outlook.com">bookings.lukas@outlook.com</a>
+                <a href="mailto:bookings.lukas@outlook.com">
+                    bookings.lukas@outlook.com
+                </a>
             </div>
+
             <div class="contact-box">
                 <h3>General & Promo</h3>
-                <a href="mailto:djlukas.belgium@outlook.com">djlukas.belgium@outlook.com</a>
+                <a href="mailto:djlukas.belgium@outlook.com">
+                    djlukas.belgium@outlook.com
+                </a>
             </div>
+
         </div>
     </section>
 
+    <!-- Footer -->
     <footer>
-        © 2026 DJ LUKAS — ALL RIGHTS RESERVED
+        © 2026 LUKAS — ALL RIGHTS RESERVED
     </footer>
 
 </body>
