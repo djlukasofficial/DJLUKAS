@@ -27,18 +27,18 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 18px 50px;
+            padding: 20px 50px;
             background: rgba(8, 8, 10, 0.85);
             backdrop-filter: blur(10px);
             z-index: 1000;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .nav-logo svg {
-            height: 24px;
-            width: auto;
-            display: block;
-            fill: #ffffff;
+        .logo-text {
+            font-size: 1.5rem;
+            font-weight: 900;
+            letter-spacing: 3px;
+            text-transform: uppercase;
         }
 
         nav ul {
@@ -73,12 +73,12 @@
             padding: 0 20px;
         }
 
-        .hero-logo svg {
-            max-width: 440px;
-            width: 85vw;
-            height: auto;
-            fill: #ffffff;
-            margin-bottom: 20px;
+        .hero h1 {
+            font-size: 4.5rem;
+            font-weight: 900;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
         }
 
         .hero p {
@@ -86,7 +86,7 @@
             color: #a0aab8;
             letter-spacing: 4px;
             text-transform: uppercase;
-            margin-bottom: 35px;
+            margin-bottom: 30px;
         }
 
         .btn {
@@ -134,7 +134,7 @@
             width: 100%;
             height: 380px;
             background-color: #16181f;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -202,7 +202,7 @@
             background: #11131a;
             padding: 40px;
             text-align: center;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255, 255, 255, 0.08);
             color: #888;
         }
 
@@ -217,7 +217,7 @@
         .contact-box {
             background: #11131a;
             padding: 40px 20px;
-            border: 1px solid rgba(255,255,255,0.08);
+            border: 1px solid rgba(255, 255, 255, 0.08);
         }
 
         .contact-box h3 {
@@ -246,22 +246,31 @@
 
         /* Mobiel */
         @media (max-width: 768px) {
-            nav { padding: 15px 20px; }
-            nav ul { display: none; }
-            .nav-logo svg { height: 20px; }
-            .about-grid, .contact-grid { grid-template-columns: 1fr; }
-            .tour-item { flex-direction: column; align-items: flex-start; gap: 10px; }
+            nav {
+                padding: 15px 20px;
+            }
+            nav ul {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            .about-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .tour-item {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
         }
     </style>
 </head>
 <body>
 
     <nav>
-        <a href="#home" class="nav-logo" aria-label="DJ LUKAS Home">
-            <svg viewBox="0 0 760 150" xmlns="http://w3.org">
-                <text x="0" y="128" font-family="'Arial Black', 'Eurostile', 'Microgramma', sans-serif" font-weight="900" font-size="145" letter-spacing="4">Lukas</text>
-            </svg>
-        </a>
+        <div class="logo-text">DJ LUKAS</div>
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
@@ -272,11 +281,7 @@
     </nav>
 
     <header id="home" class="hero">
-        <div class="hero-logo">
-            <svg viewBox="0 0 760 150" xmlns="http://w3.org">
-                <text x="50%" y="128" text-anchor="middle" font-family="'Arial Black', 'Eurostile', 'Microgramma', sans-serif" font-weight="900" font-size="145" letter-spacing="4">Lukas</text>
-            </svg>
-        </div>
+        <h1>DJ LUKAS</h1>
         <p>EDM • Belgium</p>
         <a href="#tour" class="btn">Upcoming Shows</a>
     </header>
