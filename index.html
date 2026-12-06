@@ -27,18 +27,18 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 15px 50px;
+            padding: 18px 50px;
             background: rgba(8, 8, 10, 0.85);
             backdrop-filter: blur(10px);
             z-index: 1000;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
 
-        .nav-logo {
-            height: 36px;
+        .nav-logo svg {
+            height: 24px;
             width: auto;
-            mix-blend-mode: lighten; /* Maakt de zwarte achtergrond transparant */
             display: block;
+            fill: #ffffff;
         }
 
         nav ul {
@@ -73,12 +73,12 @@
             padding: 0 20px;
         }
 
-        .hero-logo {
-            max-width: 420px;
-            width: 85%;
+        .hero-logo svg {
+            max-width: 440px;
+            width: 85vw;
             height: auto;
-            mix-blend-mode: lighten; /* Zorgt dat het logo naadloos over de achtergrond vloeit */
-            margin-bottom: 15px;
+            fill: #ffffff;
+            margin-bottom: 20px;
         }
 
         .hero p {
@@ -248,8 +248,7 @@
         @media (max-width: 768px) {
             nav { padding: 15px 20px; }
             nav ul { display: none; }
-            .nav-logo { height: 28px; }
-            .hero-logo { max-width: 280px; }
+            .nav-logo svg { height: 20px; }
             .about-grid, .contact-grid { grid-template-columns: 1fr; }
             .tour-item { flex-direction: column; align-items: flex-start; gap: 10px; }
         }
@@ -258,8 +257,10 @@
 <body>
 
     <nav>
-        <a href="#home">
-            <img src="logo.png" alt="DJ LUKAS Logo" class="nav-logo">
+        <a href="#home" class="nav-logo" aria-label="DJ LUKAS Home">
+            <svg viewBox="0 0 760 150" xmlns="http://w3.org">
+                <text x="0" y="128" font-family="'Arial Black', 'Eurostile', 'Microgramma', sans-serif" font-weight="900" font-size="145" letter-spacing="4">Lukas</text>
+            </svg>
         </a>
         <ul>
             <li><a href="#home">Home</a></li>
@@ -271,7 +272,11 @@
     </nav>
 
     <header id="home" class="hero">
-        <img src="logo.png" alt="DJ LUKAS" class="hero-logo">
+        <div class="hero-logo">
+            <svg viewBox="0 0 760 150" xmlns="http://w3.org">
+                <text x="50%" y="128" text-anchor="middle" font-family="'Arial Black', 'Eurostile', 'Microgramma', sans-serif" font-weight="900" font-size="145" letter-spacing="4">Lukas</text>
+            </svg>
+        </div>
         <p>EDM • Belgium</p>
         <a href="#tour" class="btn">Upcoming Shows</a>
     </header>
